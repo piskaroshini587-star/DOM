@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container>div>img{
+            width:100px;
+        }
+        .container{
+            display:grid;
+            grid-template-columns:repeat(auto-fill, minmax(300px, 1fr));
+            gap:10px;
+            /* border:2px solid; */
+        }
+        .product-box{
+            border:2px solid;
+            border-radius: 10px;
+            background-color: antiquewhite;
+        }
+        .product-title{
+            font-weight: bold;
+            color:blueviolet;
+            font-size:20px;
+        }
+        .highlight{
+            font-style: italic;
+            color:cadetblue;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <script src="./index.js"></script>
+    <div id="main" class="container"></div>
+</body>
+</html>
